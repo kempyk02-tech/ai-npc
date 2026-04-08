@@ -48,3 +48,9 @@ This is not a game you finish.
 
 It’s a world you can return to —
 and it won’t be the same as when you left.
+
+## Support the Project
+
+If this idea resonates with you and you want to see it become real, you can support the project here:
+
+https://gogetfunding.com/?p=9548413
